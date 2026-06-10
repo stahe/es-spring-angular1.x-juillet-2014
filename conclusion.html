@@ -15,7 +15,7 @@
         <link rel="canonical" href="https://stahe.github.io/es-spring-angular1.x-juillet-2014/conclusion.html">
       
       
-        <link rel="prev" href="ejecucion-de-la-aplicacion.html">
+        <link rel="prev" href="uso-de-la-aplicacion.html">
       
       
         <link rel="next" href="anexos.html">
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejecucion-de-la-aplicacion.html" class="md-nav__link">
+      <a href="uso-de-la-aplicacion.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Ejecución de la aplicación
+    4. Uso de la aplicación
   
 
     
@@ -485,33 +487,33 @@
 
 
 
-<p><a id="refheading1633332067866943"></a></p>
-<h1 id="5-conclusion">5. <span style="color: #365f91"><strong><span style="color: #365f91">Conclusión</span></strong></span></h1>
+<p><span id="refheading1633332067866943" name="refheading1633332067866943" class="odt-bookmark-anchor"></span></p>
+<h1 id="5-conclusion">5. <span style="color: #365f91">Conclusión</span></h1>
 <p><span style="color: #000000">Hemos creado la siguiente aplicación cliente/servidor:</span></p>
-<p><img src="images/1000000000000294000002EC2BFC7EC3.png" width="396" height="449" style="width:10.479cm;height:11.876cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000294000002EC2BFC7EC3.png" /></p>
-<p><span style="color: #000000">Para llegar a la versión final del código, tuvimos que explicar muchos aspectos de los marcos AngularJS y Spring 4. Por lo tanto, este documento puede utilizarse para aprender a utilizar estos dos marcos. La sección</span><a href="#refheading569731429907001"><u><span style="color: #0563c1"> 1.3</span></u></a><span style="color: #000000"> explica dónde encontrar el código y cómo utilizarlo.</span></p>
+<p><img src="images/1000000000000294000002EC2BFC7EC3.png" width="396" height="449" style="width:10.479cm;height:11.869cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000294000002EC2BFC7EC3.png" /></p>
+<p><span style="color: #000000">Para llegar al código final version, hemos tenido que explicar numerosos aspectos de los frameworks AngularJS y Spring 4. Por lo tanto, este documento puede utilizarse para formarse en el uso de estos dos frameworks. El apartado</span><a href="introduccion.html#refheading569731429907001"><u><span style="color: #0563c1"> 1.3</span></u></a><span style="color: #000000"> explica dónde encontrar los códigos y cómo utilizarlos.</span></p>
 <p><span style="color: #000000">Hemos demostrado que la aplicación cliente/servidor se puede utilizar en diversos entornos:</span></p>
 <ul>
-  <li><span style="color: #000000">como una aplicación web tradicional;</span>
+  <li><span style="color: #000000">como una aplicación web clásica;</span>
   </li>
-  <li><span style="color: #000000">como binario ejecutable en emuladores de Android;</span>
+  <li><span style="color: #000000">como un binario ejecutable en emuladores de Android;</span>
   </li>
 </ul>
 
-<p><span style="color: #000000">Una vez más, este tutorial no es exhaustivo en su tratamiento de los dos marcos de trabajo. En el caso de Angular, sin duda tendríamos que abordar las herramientas de pruebas que lo acompañan. Las pruebas son un paso esencial a la hora de escribir una aplicación. Las herramientas asociadas a Angular permiten automatizar estas pruebas e incorporarlas a un proceso de integración continua.</span></p>
-<p><span style="color: #000000">De este trabajo, me quedo con dos puntos clave:</span></p>
+<p><span style="color: #000000">Una vez más, este tutorial no es exhaustivo en cuanto al estudio de los dos marcos de trabajo. En el caso de Angular, sin duda habría que presentar las herramientas de pruebas que lo acompañan. Las pruebas son pasos indispensables a la hora de escribir una aplicación. Las herramientas que gravitan en torno a Angular permiten automatizarlas e incluirlas en un proceso de integración continua.</span></p>
+<p><span style="color: #000000">De este trabajo, destacaré dos puntos:</span></p>
 <ul>
-  <li><span style="color: #000000">Escribir el servicio web </span><b>de Spring </b><span style="color: #000000">fue moderadamente complicado. Desde el principio, estaba familiarizado con los conceptos de Spring. Solo encontré dificultades a la hora de proteger el servicio </span><span style="color: #000000">web y, más tarde, con la gestión de los encabezados HTTP CORS, dos áreas con las que no estaba familiarizado;</span>
+  <li><span style="color: #000000">la escritura del servicio web </span><b>Spring </b><span style="color: #000000">resultó medianamente complicada. Desde el principio, conocía bien los conceptos de Spring. Solo tuve dificultades con la seguridad del servicio web y, más tarde, con la gestión de los encabezados HTTP CORS, dos ámbitos que desconocía;</span>
   </li>
-  <li><span style="color: #000000">Escribir el cliente </span><b>Angular </b><span style="color: #000000">fue mucho más complejo por varias razones:</span>
+  <li><span style="color: #000000">la programación del cliente </span><b>Angular </b><span style="color: #000000">fue mucho más compleja por diferentes razones:</span>
     <ul>
-      <li><span style="color: #000000">No tenía suficientes conocimientos del lenguaje JavaScript y sus capacidades;</span>
+      <li><span style="color: #000000">no tenía suficientes conocimientos del lenguaje Javascript y de sus posibilidades;</span>
       </li>
-      <li><span style="color: #000000">Me costaba entender cómo funciona la programación asíncrona dentro del navegador. Lo concebía como en un servidor, donde esta asincronía se logra mediante el uso simultáneo de múltiples subprocesos. En el navegador, solo hay un subproceso, y las tareas asíncronas se procesan secuencialmente en lugar de en paralelo. Más concretamente, las tareas asíncronas pueden ejecutarse en paralelo (múltiples solicitudes HTTP, por ejemplo), pero los eventos que desencadenan al completarse se procesan secuencialmente. Por lo tanto, no hay que gestionar ninguna ejecución concurrente, ni los numerosos problemas que ello conlleva;</span>
+      <li><span style="color: #000000">me costó entender cómo funcionaba la programación asíncrona dentro del navegador. Razonaba como si se tratara de un servidor, donde esta asincronía se consigue mediante el uso simultáneo de varios subprocesos. En el navegador, solo hay un subproceso, y las tareas asíncronas se procesan sucesivamente y no en paralelo. Más concretamente, las tareas asíncronas pueden ejecutarse en paralelo (por ejemplo, múltiples solicitudes HTTP), pero  los eventos que producen al finalizar se procesan secuencialmente. Por lo tanto, no hay que gestionar una ejecución concurrente con los numerosos problemas que ello conlleva;</span>
       </li>
-      <li><span style="color: #000000">Angular es un marco de trabajo muy completo con muchos conceptos (MVC, directivas, servicios, ámbito del modelo, etc.). Se tarda mucho tiempo en aprenderlo;</span>
+      <li><span style="color: #000000">Angular es un marco de trabajo completo con numerosos conceptos (MVC, directivas, servicios, ámbito de los modelos, etc.). Su aprendizaje es long;</span>
       </li>
-      <li><span style="color: #000000">Angular no impone un método de desarrollo específico. Por lo tanto, para lograr el mismo resultado, se pueden utilizar diferentes arquitecturas. Esto resulta confuso. Me siento más cómodo con marcos cerrados en los que todo el mundo utiliza los mismos patrones de diseño. Por eso, he buscado constantemente replicar los patrones de diseño que utilizo en el lado del servidor. Estoy satisfecho con el resultado porque creo que es reproducible. Eso es lo que buscaba. Pero no tengo ni idea de si me he desviado o no de las «buenas prácticas» de Angular;</span>
+      <li><span style="color: #000000">Angular no impone ningún método de desarrollo. Así, para llegar al mismo resultado, se pueden utilizar diferentes arquitecturas. Esto resulta desconcertante. Me siento más cómodo con marcos cerrados en los que todo el mundo utiliza los mismos patrones de diseño (design pattern). Por lo tanto, he buscado constantemente reproducir los patrones de diseño que utilizo en el lado del servidor. Estoy satisfecho con el resultado porque creo que es reproducible. Es lo que buscaba. Pero no sé en absoluto si me he desviado o no de las «buenas prácticas» de Angular;</span>
       </li>
     </ul>
   </li>
